@@ -1,0 +1,35 @@
+body{
+  font-family: Arial;
+  background:#f4f4f4;
+}
+
+.container{
+  width:400px;
+  margin:100px auto;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  font-size:16px;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+}
+
+li{
+  padding:8px;
+  background:white;
+  border-bottom:1px solid #ddd;
+  cursor:pointer;
+}
+
+li:hover{
+  background:#eee;
+}
+
+.active{
+  background:#b9e215;
+}
