@@ -33,7 +33,7 @@ JavaScript (Vanilla JS)
 
 OMDb API
 
-📂 Project Structure
+📂 Project Structure  
 ├── DOM Elements
 ├── State Management
 ├── Data Layer (API calls)
